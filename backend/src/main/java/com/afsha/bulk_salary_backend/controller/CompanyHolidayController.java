@@ -9,7 +9,10 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/holidays")
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = {
+        "http://localhost:5173",
+        "https://salaryflow-pro-nine.vercel.app"
+})
 public class CompanyHolidayController {
 
     private final CompanyHolidayService holidayService;

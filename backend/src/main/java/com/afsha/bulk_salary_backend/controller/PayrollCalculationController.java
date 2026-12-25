@@ -1,13 +1,17 @@
 package com.afsha.bulk_salary_backend.controller;
 
 import com.afsha.bulk_salary_backend.service.PayrollCalculationService;
+
 import org.springframework.web.bind.annotation.*;
 
 import java.util.Map;
 
 @RestController
 @RequestMapping("/api/payroll")
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = {
+        "http://localhost:5173",
+        "https://salaryflow-pro-nine.vercel.app"
+})
 public class PayrollCalculationController {
 
     private final PayrollCalculationService payrollCalculationService;

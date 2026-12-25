@@ -11,7 +11,10 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/attendance")
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = {
+        "http://localhost:5173",
+        "https://salaryflow-pro-nine.vercel.app"
+})
 public class AttendanceController {
 
     private final AttendanceService attendanceService;

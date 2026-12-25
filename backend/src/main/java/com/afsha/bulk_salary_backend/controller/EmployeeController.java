@@ -4,12 +4,16 @@ import com.afsha.bulk_salary_backend.entity.Employee;
 import com.afsha.bulk_salary_backend.service.EmployeeService;
 
 import org.springframework.web.bind.annotation.*;
+
 import java.util.List;
 import java.util.Optional;
 
 @RestController
 @RequestMapping("/api/employees")
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = {
+        "http://localhost:5173",
+        "https://salaryflow-pro-nine.vercel.app"
+})
 public class EmployeeController {
 
     private final EmployeeService employeeService;

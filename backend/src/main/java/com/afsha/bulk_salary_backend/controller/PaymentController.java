@@ -13,7 +13,10 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/payments")
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = {
+        "http://localhost:5173",
+        "https://salaryflow-pro-nine.vercel.app"
+})
 public class PaymentController {
 
     private final PaymentRepository paymentRepository;

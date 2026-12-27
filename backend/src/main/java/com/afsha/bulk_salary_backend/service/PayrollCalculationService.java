@@ -142,6 +142,7 @@ public class PayrollCalculationService {
             }
         }
 
+        // Calculate salary and absent-day deduction
         double monthlySalary = employee.getSalary();
 
         double dailySalary = totalWorkingDays == 0
@@ -180,8 +181,8 @@ public class PayrollCalculationService {
 
             result.put("status", "IN_PROGRESS");
             result.put("message",
-                    "Attendance is complete so far. Final payroll is available after the month ends.");
-            result.put("netSalary", null);
+                    "Provisional salary calculated successfully based on attendance so far.");
+            result.put("netSalary", netSalary);
 
         } else {
 
